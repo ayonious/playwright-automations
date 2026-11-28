@@ -1,0 +1,15 @@
+{
+  "name": "meetup-draft-automation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "draft": "tsx src/create-draft.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "playwright": "^1.58.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
